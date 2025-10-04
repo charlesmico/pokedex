@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+:root {
+    --black-shade: #000000;
+    --white-shade: #FFFFFF;
+    --gray-shade: #94a1b2;
+    --blue-shade: #2A86FF;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/*  */
+
+.card {
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* Modal backdrop */
+.backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
